@@ -1,4 +1,4 @@
-# Parameters
+
 
 This page describes all available controls of the **Drawbar Drone Synth**.
 
