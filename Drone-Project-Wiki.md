@@ -4,7 +4,7 @@ This is an additive synthesis engine inspired by organ drawbars, implemented in 
 ## Overview
 - **Drawbar Drone** generates sustained tones with selectable harmonics.
 - Designed for practice drones, intonation training, and exploration of tuning systems.
-- Runs in Faust Web Editor and can be exported as a WebAudio app.
+- Runs in [Faust Web Editor](https://fausteditor.grame.fr/) and can be exported as a WebAudio app.
 
 ## Quick Links
 - [Installation & Usage](./Installation-&-Usage)
