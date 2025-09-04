@@ -9,4 +9,5 @@
 ### Links
 - [README](../blob/main/README.md)
 - [Changelog](../blob/main/CHANGELOG.md)
+- [Notes](../blob/main/Notes.md)
 - [Faust Web Editor](https://fausteditor.grame.fr/)
