@@ -1,6 +1,3 @@
-Welcome to the faust-drawbar-drone wiki!
-
-
 Welcome to the Drone Project wiki!  
 This is an additive synthesis engine inspired by organ drawbars, implemented in **Faust**.  
 
