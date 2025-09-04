@@ -1,5 +1,5 @@
 Welcome to the Drone Project wiki!  
-This is an additive synthesis engine inspired by organ drawbars, implemented in **Faust**.  
+This is an additive synthesis engine inspired by organ drawbars, implemented in [**Faust**](https://faust.grame.fr/).  
 
 ## Overview
 - **Drawbar Drone** generates sustained tones with selectable harmonics.
