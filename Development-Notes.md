@@ -51,4 +51,4 @@ This page collects technical notes, quirks, and open questions encountered durin
 ## Known Issues
 - Web IDE on iOS fails to start DSP entirely.  
 - Some parameters (e.g. Equal/Just switch) display labels too close to controls.  
-- Scope/Spectrogram not always reliable in mobile browsers.
+- No Scope/Spectrogram.
