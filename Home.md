@@ -6,13 +6,5 @@ This is an additive synthesis engine inspired by organ drawbars, implemented in 
 - Designed for practice drones, intonation training, and exploration of tuning systems.
 - Runs in [Faust Web Editor](https://fausteditor.grame.fr/) and can be exported as a WebAudio app.
 
-## Quick Links
-
-- [Parameters](./Parameters)
-- [Temperament & Tuning](./Temperament-&-Tuning)
-- [Quick Presets](./Quick-Presets)
-- [Development Notes](./Development-Notes)
-
-
 ## Example
 To hear the Drone quickly, paste the Faust code into [Faust Editor](https://fausteditor.grame.fr/).
