@@ -13,6 +13,7 @@ This is an additive synthesis engine inspired by organ drawbars, implemented in 
 - [Installation & Usage](./Installation-&-Usage)
 - [Parameters](./Parameters)
 - [Temperament & Tuning](./Temperament-&-Tuning)
+- [Quick Presets](./Quick-Presets)
 - [Development Notes](./Development-Notes)
 - [Roadmap](./Roadmap)
 
