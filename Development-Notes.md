@@ -34,10 +34,6 @@ This page collects technical notes, quirks, and open questions encountered durin
   Faust’s auto-generated UI packs labels and sliders tightly.  
   True layout control requires exporting to WebAudio and designing a custom frontend.
 
-- **No persistence**  
-  Presets are not saved inside the Faust IDE.  
-  Users must re-enter settings manually.
-
 ---
 
 ## Future Work
