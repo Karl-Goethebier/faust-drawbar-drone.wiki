@@ -8,10 +8,6 @@ This page collects technical notes, quirks, and open questions encountered durin
   The Faust Web IDE sometimes shows *"Diagram not available"* instead of the scope.  
   This does not affect sound output.
 
-- **Audio panel missing**  
-  On some iOS devices, the lower console/scope panel does not appear.  
-  Workaround: use the [Faust Web Editor](https://fausteditor.grame.fr/) instead of the IDE.
-
 ---
 
 ## Parameter Design
