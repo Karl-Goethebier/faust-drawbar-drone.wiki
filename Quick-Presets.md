@@ -1,4 +1,4 @@
-# Quick Presets
+
 
 This page lists some ready-made settings for the **Drawbar Drone Synth**.  
 Use these as starting points and adapt to taste.
