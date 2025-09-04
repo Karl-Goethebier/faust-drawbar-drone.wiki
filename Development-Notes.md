@@ -5,8 +5,8 @@ This page collects technical notes, quirks, and open questions encountered durin
 ## Web IDE / iPad Quirks
 
 - **Diagram not available**  
-  The Faust Web IDE sometimes shows *"Diagram not available"* instead of the scope.  
-  This does not affect sound output.
+  The Faust Web IDE shows *"Diagram not available"* instead of the scope.  
+  There is no output - nothing happens.
 
 ---
 
